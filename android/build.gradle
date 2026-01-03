@@ -24,7 +24,10 @@ apply plugin: 'com.android.library'
 
 android {
     compileSdkVersion 33
-
+namespace "com.inkbook.googleonetapsignin"   // <-- ADD THIS
+buildFeatures {
+        buildConfig = true   // <-- optional but helps avoid future errors
+    }
     defaultConfig {
         minSdkVersion 21
         testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
