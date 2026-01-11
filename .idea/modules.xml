@@ -2,7 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/vocsy_epub_viewer.iml" filepath="$PROJECT_DIR$/.idea/vocsy_epub_viewer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/vocsy_epub_viewer.iml" filepath="$PROJECT_DIR$/vocsy_epub_viewer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/android/vocsy_epub_viewer_android.iml" filepath="$PROJECT_DIR$/android/vocsy_epub_viewer_android.iml" />
     </modules>
   </component>
 </project>
